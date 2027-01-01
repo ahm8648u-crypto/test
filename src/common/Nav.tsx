@@ -27,7 +27,7 @@ export default function Nav() {
    
   return (
     <>
-    <div className="w-full h-14 sm:h-20.25 bg-(--dark-color) flex items-center justify-between px-3 lg:px-26 border border-yellow-900">
+    <div className="w-full h-14 sm:h-20.25 bg-(--dark-color) flex items-center justify-between px-3 lg:px-26 border border-yellow-900 fixed">
         <div className={`w-max sm:hidden duration-300 border p-1 rounded cursor-pointer ${isOpen==true?"border-(--main-color) bg-amber-600/25":"border-yellow-900"}`}>
             
             <IoMenu onClick={()=>setOpen(!isOpen)} className={`text-(--third-color) text-2xl block sm:hidden duration-1000 ${isOpen==true?"hidden":""}` } />
