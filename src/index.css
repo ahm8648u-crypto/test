@@ -1,0 +1,20 @@
+@import '@fontsource/aref-ruqaa';
+@import "@fontsource/almarai";
+
+@import 'tailwindcss';
+
+@theme {
+  --font-ruqaa: 'Aref Ruqaa';
+  --font-almarai: 'Almarai',serif;
+
+}
+
+:root{
+  --main-color:#B4703F;
+  --secondary-color:#E0C39A;
+  --third-color:#F3E7D8;
+  --fourth-color:#C08B4E;
+  --dark-color:#3A2A22;
+  
+
+}
