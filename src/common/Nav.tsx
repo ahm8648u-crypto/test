@@ -99,7 +99,7 @@ export default function Nav() {
           <p className="flex items-center gap-2 text-(--fourth-color) text-sm"> أقسام المتجر<TfiLayoutLineSolid/></p>
         </div>
 
-        <div className="text-right"> 
+        <div className="text-right overflow-y-auto"> 
              <ul className="mt-8 ">
                 {links2.map((el)=>(
                     
