@@ -92,7 +92,7 @@ export default function Nav() {
 
     </div>
     {/* بداية صفحة اللينكات */}
-    <div className={`p-4 w-full min-h-dvh bg-(--dark-color)  ${isOpen==true?"translate-x-0" : "translate-x-full"} duration-500 md:hidden`}onClick={()=>setOpen(!isOpen)}>
+    <div className={`fixed top-14 p-4 w-full min-h-dvh bg-(--dark-color)  ${isOpen==true?"translate-x-0" : "translate-x-full"} duration-500 md:hidden`}>
         <div className="flex justify-between ">
           <p className="text-(--secondary-color)/35 text-sm">اضغط للتصفح</p>
 
