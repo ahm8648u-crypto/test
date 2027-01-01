@@ -100,10 +100,10 @@ export default function Nav() {
         </div>
 
         <div className="text-right"> 
-             <ul className="mt-15 ">
+             <ul className="mt-8 ">
                 {links2.map((el)=>(
                     
-                    <li key={el.href} className="py-11 border-t border-(--fourth-color)/15 flex items-center justify-end gap-2">
+                    <li key={el.href} className="py-10 border-t border-(--fourth-color)/15 flex items-center justify-end gap-2">
                         
 
                         <div>
