@@ -104,14 +104,14 @@ export default function Nav() {
              <ul className="mt-8 ">
                 {links2.map((el)=>(
                     
-                    <li key={el.href} className="relative py-8 border-t border-(--fourth-color)/15 flex items-center justify-end gap-2">
-                        <IoIosArrowBack className="text-left absolute left-0 text-(--secondary-color)/50" />
+                    <li key={el.href} className="relative py-5 border-t border-(--fourth-color)/15 flex items-center justify-end gap-2">
+                        <IoIosArrowBack className="text-left absolute left-0 text-(--secondary-color)/55" />
  
                         <div>
                              <a href={el.href} className="text-(--third-color)   font-ruqaa text-2xl ">
                             {el.name}
                         </a>
-<p dir="rtl" className="text-(--secondary-color)/50 text-sm">
+<p dir="rtl" className="text-(--secondary-color)/55 text-sm">
   {el.delivery ?? `${el.count} صنف · من ${el.price} ج.م`}
 </p>                        </div>
                         
