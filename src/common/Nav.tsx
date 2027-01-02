@@ -5,6 +5,7 @@ import { useState } from "react";
 import { LuX } from "react-icons/lu";
 import { TfiLayoutLineSolid } from "react-icons/tfi";
 import { IoIosArrowBack } from "react-icons/io";
+import { FaDiamond } from "react-icons/fa6";
 
 
 export default function Nav() {
@@ -119,11 +120,25 @@ export default function Nav() {
                            0{links2.length  - 4 + links2.indexOf(el)}
                         </p>
                     </li>
+
                 ))}
             </ul>
+            
 
         </div>
-
+<div className="relative top-2 ">
+                <p className=" flex flex-row items-center  border-t border-(--fourth-color)/15 pt-5 " >
+                   <FaDiamond className="absolute right-0 text-(--fourth-color) text-[8px]"/>
+                   <p className="text-[12px] flex text-(--third-color) absolute right-4" dir="rtl">توصيل خلال ساعه داخل الزقازيق    .  <p className="text-(--secondary-color)/55">من 10 ص ل10 م </p>
+                 </p></p>
+            </div>
+            <div>
+                <div className="flex gap-3 relative top-7">
+                   <button className=" border border-yellow-900 border-0.5 text-white px-9 py-2">واتساب</button>
+                    <button className="bg-(--main-color) px-6 py-2 font-almarai font-medium">اطلب دلوقتي</button>
+                </div>
+                <p></p>
+            </div>
          
     </div>
     {/* نهاية صفحة اللينكات */}
