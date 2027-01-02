@@ -4,6 +4,7 @@ import { IoMenu } from "react-icons/io5";
 import { useState } from "react";
 import { LuX } from "react-icons/lu";
 import { TfiLayoutLineSolid } from "react-icons/tfi";
+import { IoIosArrowBack } from "react-icons/io";
 
 
 export default function Nav() {
@@ -94,7 +95,7 @@ export default function Nav() {
     {/* بداية صفحة اللينكات */}
     <div className={`fixed top-14 p-4 w-full min-h-dvh bg-(--dark-color)  ${isOpen==true?"translate-x-0" : "translate-x-full"} duration-500 md:hidden`}>
         <div className="flex justify-between ">
-          <p className="text-(--secondary-color)/35 text-sm">اضغط للتصفح</p>
+          <p className="text-(--secondary-color)/60 text-sm">اضغط للتصفح</p>
 
           <p className="flex items-center gap-2 text-(--fourth-color) text-sm"> أقسام المتجر<TfiLayoutLineSolid/></p>
         </div>
@@ -103,14 +104,14 @@ export default function Nav() {
              <ul className="mt-8 ">
                 {links2.map((el)=>(
                     
-                    <li key={el.href} className="py-10 border-t border-(--fourth-color)/15 flex items-center justify-end gap-2">
-                        
-
+                    <li key={el.href} className="relative py-8 border-t border-(--fourth-color)/15 flex items-center justify-end gap-2">
+                        <IoIosArrowBack className="text-left absolute left-0 text-(--secondary-color)/50" />
+ 
                         <div>
                              <a href={el.href} className="text-(--third-color)   font-ruqaa text-2xl ">
                             {el.name}
                         </a>
-<p dir="rtl" className="text-(--secondary-color)/35 text-sm">
+<p dir="rtl" className="text-(--secondary-color)/50 text-sm">
   {el.delivery ?? `${el.count} صنف · من ${el.price} ج.م`}
 </p>                        </div>
                         
