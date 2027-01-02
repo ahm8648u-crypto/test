@@ -133,7 +133,7 @@ export default function Nav() {
                  </p></p>
             </div>
             <div>
-                <div className="flex gap-3 relative top-7">
+                <div className="flex gap-3 relative top-7 justify-center">
                    <button className=" border border-yellow-900 border-0.5 text-white px-9 py-2">واتساب</button>
                     <button className="bg-(--main-color) px-6 py-2 font-almarai font-medium">اطلب دلوقتي</button>
                 </div>
